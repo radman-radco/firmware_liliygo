@@ -12,7 +12,7 @@
 #define JS_ATOM_new 31
 #define JS_ATOM_in 33
 #define JS_ATOM_instanceof 35
-#define JS_ATOM_do 39
+#define JS_ATOM_do 39 
 #define JS_ATOM_while 41
 #define JS_ATOM_for 44
 #define JS_ATOM_break 46
