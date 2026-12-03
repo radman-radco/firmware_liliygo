@@ -5,8 +5,6 @@
 
 uint32_t badusbFileCallback(cmd *c) {
 #ifndef LITE_VERSION
-    // badusb run_from_file HelloWorld.txt
-
     Command cmd(c);
 
     Argument arg = cmd.getArgument("filepath");
