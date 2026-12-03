@@ -1,7 +1,7 @@
 #include "config.h"
 #include "mifare_keys_manager.h"
 #include "sd_functions.h"
-#include <algorithm>
+#include <algorithm> 
 
 JsonDocument BruceConfig::toJson() const {
     JsonDocument jsonDoc;
