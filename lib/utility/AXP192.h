@@ -1,4 +1,4 @@
-#ifndef __AXP192_H__
+#ifndef __AXP192_H__.  
 #define __AXP192_H__
 
 #include <Arduino.h>
